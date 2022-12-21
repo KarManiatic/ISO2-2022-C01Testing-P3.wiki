@@ -70,7 +70,7 @@ Las tareas a realizar para los cambios serían las siguientes:
 
 - T2 (Clase AsignarCuenta/método comprobar): Añadir llaves a cada if...else como medida de formato.
 
-- T3 (Clase AsignarCuenta): Cambiar el tipo de las tres variables edad, estudiante y independizado a final. Recolocarlas de acuerdo a su nueva condición.
+- T3 (Clase AsignarCuenta): Cambiar el tipo de las tres variables edad, estudiante e independizado a final. Recolocarlas de acuerdo a su nueva condición.
 
 - T4 (Clase Cliente): Cambiar los nombres de los parámetros introducidos en el constructor.
 
