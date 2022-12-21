@@ -22,13 +22,57 @@ Según FindBugs, que indica 3 bugs, los errores a mejorar del código serían lo
 
 # Informe de diagnóstico
 
-## Análisis exploratorio de los cambios
+## Estudio de los posibles cambios
 
-## Criterio de prioridad
+Los posibles cambios al sistema para solucionar los problemas detectados anteriormente con los plugins serían los siguientes:
+**PC:**Posible cambio.
+
+- PC1 - En el método comprobar (al que pertenecen las líneas 9, 11, 13, 18, 20, 21 y 22), donde teníamos un return por cada if, se puede crear una variable de tipo String, que sea a lo que se asigna el valor de salida y al final del método, un único return que devuelva esa variable.
+
+- PC2 - En el método comprobar, añadir a cada if...else, sus correspondientes llaves de inicio y fin, para cumplir con el formato.
+
+- PC3 - En la clase AsignarCuenta, poner como final aquellas variables utilizadas como un valor que no cambia durante la ejecución (edad, estudiante, independizado).
+
+- PC4 - En la clase Cliente, cambiar la nomenclatura de las variables que se introducen como parámetro al constructor, pues se pueden confundir con los atributos de la clase. 
+
+Con estos cambios se satisfarían todos los criterios propuestos por PMD/Findbugs para mejorar el código.  
 
 ## Análisis de viabilidad
 
+Para cada cambio, la viabilidad será diferente, por lo que analizaremos estos de forma individual:
+
+- PC1: Para realizar este cambio, supondría la creación de una nueva variable y la sustitución de todos los return por una asignación de el valor deseado a esta.  Además, es sencillo de implementar por lo que es viable, ya que cambiaría el funcionamiento del programa pero no el resultado con un esfuerzo pequeño.
+
+- PC2: Para realizar este cambio, supondría añadir llaves como una medida de formato, por lo que es un esfuerzo mínimo en pro de la legibilidad del código, por lo que es viable.
+
+- PC3: Para realizar este cambio, supondría cambiar el tipo de las tres variables, haciéndolas de acuerdo a su naturaleza. Es un cambio sencillo y que no supone esfuerzo superior, por lo que es viable.
+
+- Pc4: Para realizar este cambio, tendríamos que cambiar los nombres de los parámetros introducidos en el constructor. De nuevo, no es un cambio que suponga gran esfuerzo, por lo que es viable.
+
+En resumen, los cuatro cambios propuestos son viables, por lo que se realizarán en su totalidad. El orden se define en las secciones siguientes.
+
+## Criterio de prioridad
+
+El criterio de prioridad se ha organizado de acuerdo al nivel de esfuerzo de solución del error. Por ello, se producirán primero aquellos cambios que supongan más esfuerzo y más tarde aquellos con un esfuerzo mínimo.
+
+|PC|Prioridad|
+|:-:|:-:|
+|PC1|1|
+|PC2|2|
+|PC3|3|
+|PC4|4|
+
 ## Asignación de tareas
+
+Las tareas a realizar para los cambios serían las siguientes:
+
+- T1 (Clase AsignarCuenta/método comprobar): Creación de una nueva variable de tipo String y sustitución de todos los return por una asignación de el valor deseado a esta variable. Añadir return al final del método.
+
+- T2 (Clase AsignarCuenta/método comprobar): Añadir llaves a cada if...else como medida de formato.
+
+- T3 (Clase AsignarCuenta): Cambiar el tipo de las tres variables edad, estudiante y independizado a final. Recolocarlas de acuerdo a su nueva condición.
+
+- T4 (Clase Cliente): Cambiar los nombres de los parámetros introducidos en el constructor.
 
 ## Plan de mantenimiento
 
