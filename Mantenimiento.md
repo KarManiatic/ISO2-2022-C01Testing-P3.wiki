@@ -74,7 +74,30 @@ Las tareas a realizar para los cambios serían las siguientes:
 
 - T4 (Clase Cliente): Cambiar los nombres de los parámetros introducidos en el constructor.
 
+La asignación de tareas, se acuerda en el equipo de la siguiente forma:
+
+- T1 - Carlos Romero Navarro
+
+- T2 - Víctor Ortega Gómez
+
+- T3 - Carlos Romero Navarro
+
+- T4 - Víctor Ortega Gómez
+
 ## Plan de mantenimiento
+
+El plan de mantenimiento se acuerda a día 21/12/2022, con fecha de inicio y final ese mismo día, por el esfuerzo estimado de realización, que se estima en 2h, pero puede ser menor. Así, el plan de mantenimiento comenzaría a las 16:30h de ese día y terminaría a las 19:00h. 
+Las tareas, con sus duraciones, se expresan en la siguiente tabla:
+
+|TAREA|ENCARGADO|DURACIÓN|HORA LÍMITE|
+|:-:|:-:|:-:|:-:|
+|T1|Carlos|30min|17:00h|
+|T2|Víctor|30min|17:30h|
+|T3|Carlos|30min|18:00h|
+|T4|Víctor|30min|18:30h|
+|Informes|Víctor y Carlos|30min|19:00h|
+
+Todas estas tareas están trazadas mediante los Issues abiertos y se realizarán sobre la rama Mantenimiento. En caso de ser exitosas, se realizará un Pull Request hacia la rama main, para generar una nueva versión.
 
 ## Registro de aprobación
 
