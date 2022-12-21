@@ -121,6 +121,9 @@ Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá 
 ## Estado del sistema tras los cambios
 
 Tras realizar la ejecución de los plugins sobre el proyecto, obtenemos los informes generados por estos. Como era de esperar, los cambios realizados han solucionado los problemas relacionados de la T1, T2 y T3, aunque el problema relacionado con la T4 no ha sido solucionado. Tras un pequeño análisis, el equipo no ha sido capaz de encontrar solución a este, por lo que se planteará para futuros mantenimientos, en los que un equipo con mayor experiencia pueda llegar a una solución. 
+
 En cuanto a los nuevos errores encontrados, son errores de formato que de ser solucionados, generarían errores de funcionamiento del sistema, por lo que se decide ignorarlos, ya que no son críticos para el sistema. Esto sería un resumen de toda la información proporcionada por la herramienta PMD.
+
 En la herramienta Findbugs, vemos un cambio muy importante, ya que pasamos de tener 3 bugs maliciosos con prioridad media, a haberlos solucionado, ya que pese a no haber solucionado los pequeños errores en PMD, la T4 sí ha solucionado esos bugs.
+
 Añadido a esto, tras los cambios, la cobertura de sentencias pasa de un 85% a un 86,6%, que no es un cambio significativo, pero es un dato a destacar. 
