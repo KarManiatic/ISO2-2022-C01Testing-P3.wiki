@@ -99,8 +99,21 @@ Las tareas, con sus duraciones, se expresan en la siguiente tabla:
 
 Todas estas tareas están trazadas mediante los Issues abiertos y se realizarán sobre la rama Mantenimiento. En caso de ser exitosas, se realizará un Pull Request hacia la rama main, para generar una nueva versión.
 
+Se han tenido en cuenta a la hora de planificar los conflictos que puedan surgir, principalmente por la edición de una misma clase. Por ello, no se podrán pasar a una tarea sin haber terminado la anterior, para poder trabajar sobre el incremento de la anterior tarea realizada por el compañero.
+
 ## Registro de aprobación
+
+El registro de aprobación es aprobado por los integrantes del equipo a día 21/12/2022. 
+Se crean los issues y se realizan todas las tareas, cerrando los issues correspondientes a la milestone "Mantenimiento".
+A continuación podemos ver una captura que verifica que todos los issues están cerrados, así como los incrementos mediante commits:
+*NOTA*: Tras algunos problemas a la hora de subir los informes, hay 1 commit sobre la rama Mantenimiento que es el incremento real de esta.
+ 
+![image](https://user-images.githubusercontent.com/92088673/208957903-d6318046-2fbd-4744-bb69-ef804cca020b.png)
+
+![image](https://user-images.githubusercontent.com/92088673/208958001-ae17071f-40b9-44ff-a220-18a5c469c483.png)
 
 # Informe de ejecución 
 
 ## Uso de ramas para cambios en mantenimiento
+
+Para tratar con el mantenimiento, se crea la rama Mantenimiento, que contendrá los informes y cambios correspondientes a los incrementos de estos. A su vez, en caso de que los cambios sean fructíferos, se planteará la opción de realizar un pull&request hacia la rama main, con el objetivo de incrementar esta hasta su versión 1.0.0, ya con el mantenimiento comprobado.
